@@ -1,0 +1,23 @@
+bounds:
+  x: [0, 50]
+  y: [0, 50]
+  z: [0, 50]
+
+initial_configuration:
+  - [5, 25, 25]
+
+obstacles:
+  - type: box
+    position: [25, 25, 12]
+    size: [2, 50, 24]
+    rotation: [0, 0, 0]
+    color: red
+  - type: box
+    position: [25, 25, 38]   # 22 + w (w=1.8)
+    size: [2, 50, 24]
+    rotation: [0, 0, 0]
+    color: red
+
+goals:
+  - position: [45, 25, 25]
+    radius: 1.0
